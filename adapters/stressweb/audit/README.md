@@ -1,0 +1,13 @@
+# StressWeb historical parity audit
+
+The audit covers 84 included trials, comprising 72 formal trials and 12 sanity trials, plus three Harbor attempts excluded from the published scores. Each trial reports its task, phase, score, four checkpoint results, recorded steps and stop reason. Action entries contain only a normalized action type and the reported success value. A null success value means the native action entry did not record an execution result. Original timestamps come from the first and last trajectory entries and carry no timezone. Harbor timestamps are UTC and distinguish trial and agent execution times. The SHA-256 values identify the original result or Harbor action record used for extraction. [Trial records](trials.json)
+
+Three Harbor attempts had execution exceptions. Run 1 Q1 semanticE reached 99 logged actions before its watchdog expired. Run 3 Q4 semanticS first stopped on a model API read timeout after 64 actions. Its first retry reached 96 actions before its watchdog expired. Their checkpoint scores describe the page states at interruption. Harbor recorded valid verifier outputs for all three, and the paired analysis excluded them because agent execution did not complete.
+
+No included trial stopped with a recorded agent exception. Across all 87 records, no terminal action carried an unknown parameter. One nonterminal action in Harbor run 1 Q1 perturbed was rejected for an unknown parameter. The trial continued and passed all four checkpoints.
+
+The published comparison uses the replacement trials. The counterfactual substitutes the checkpoint outcomes recorded at 99 and 96 actions for the two corresponding replacements and leaves the 64-action attempt excluded. Harbor's formal totals change from 28/36 to 26/36 task successes and from 131/144 to 128/144 checkpoints. The outcomes of uninterrupted attempts are unknown. Whether the exclusions systematically favored Harbor remains unresolved. [Sensitivity analysis](sensitivity.json)
+
+Both drivers requested `deepseek-v4.1-flash`. A separate compatibility probe returned `deepseek-v4-1-flash-261214`. Per-call returned model IDs and token counts are unavailable for the historical trials. Harbor runs 2 and 3 first started at 07:37:10 and 09:16:35 UTC on 2026-12-21. The final run 3 replacement ended at 17:46:55 UTC, leaving a longer window for that case.
+
+The estimated API cost is **USD 6.46**, the rounded increase in the 2077AI cumulative usage counter between 05:16:20 and 17:59:52 UTC on 2026-12-21. This window includes both formal sides, timeout attempts and the supplementary CLI evaluation. It excludes pilot, sanity and container charges. Only the aggregate charge estimate is available.

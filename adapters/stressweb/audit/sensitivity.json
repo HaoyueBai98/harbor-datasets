@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "runs": [
+    "r1",
+    "r2",
+    "r3"
+  ],
+  "scores_in_fractions": true,
+  "substitutions": [
+    {
+      "side": "harbor",
+      "run": "r1",
+      "task": "note-q1-semantice",
+      "included_replacement_steps": 76,
+      "excluded_watchdog_steps": 99,
+      "included_replacement_score": {
+        "reward": 1,
+        "checkpoint_pass_rate": 1.0,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      "excluded_watchdog_score": {
+        "reward": 0,
+        "checkpoint_pass_rate": 0.75,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": false
+        }
+      }
+    },
+    {
+      "side": "harbor",
+      "run": "r3",
+      "task": "note-q4-semantics",
+      "included_replacement_steps": 72,
+      "excluded_watchdog_steps": 96,
+      "included_replacement_score": {
+        "reward": 1,
+        "checkpoint_pass_rate": 1.0,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      "excluded_watchdog_score": {
+        "reward": 0,
+        "checkpoint_pass_rate": 0.5,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": false,
+          "cp4_folder_name_correct": false
+        }
+      }
+    }
+  ],
+  "published_comparison": {
+    "original": {
+      "overall_success": {
+        "per_run_pass_counts": [
+          9,
+          7,
+          6
+        ],
+        "per_run_total": 12,
+        "aggregate_pass_count": 22,
+        "aggregate_total": 36,
+        "per_run_scores": [
+          0.75,
+          0.583333,
+          0.5
+        ],
+        "mean": 0.611111,
+        "sample_sem": 0.073493,
+        "range": [
+          0.5,
+          0.75
+        ]
+      },
+      "checkpoint_pass_rate": {
+        "per_run_pass_counts": [
+          43,
+          41,
+          39
+        ],
+        "per_run_total": 48,
+        "aggregate_pass_count": 123,
+        "aggregate_total": 144,
+        "per_run_scores": [
+          0.895833,
+          0.854167,
+          0.8125
+        ],
+        "mean": 0.854167,
+        "sample_sem": 0.024056,
+        "range": [
+          0.8125,
+          0.895833
+        ]
+      }
+    },
+    "harbor": {
+      "overall_success": {
+        "per_run_pass_counts": [
+          11,
+          10,
+          7
+        ],
+        "per_run_total": 12,
+        "aggregate_pass_count": 28,
+        "aggregate_total": 36,
+        "per_run_scores": [
+          0.916667,
+          0.833333,
+          0.583333
+        ],
+        "mean": 0.777778,
+        "sample_sem": 0.100154,
+        "range": [
+          0.583333,
+          0.916667
+        ]
+      },
+      "checkpoint_pass_rate": {
+        "per_run_pass_counts": [
+          46,
+          45,
+          40
+        ],
+        "per_run_total": 48,
+        "aggregate_pass_count": 131,
+        "aggregate_total": 144,
+        "per_run_scores": [
+          0.958333,
+          0.9375,
+          0.833333
+        ],
+        "mean": 0.909722,
+        "sample_sem": 0.038665,
+        "range": [
+          0.833333,
+          0.958333
+        ]
+      }
+    },
+    "comparison": {
+      "overall_success": {
+        "harbor_minus_original": 0.166667,
+        "run_ranges_overlap": true
+      },
+      "checkpoint_pass_rate": {
+        "harbor_minus_original": 0.055555,
+        "run_ranges_overlap": true
+      }
+    }
+  },
+  "counterfactual_comparison": {
+    "original": {
+      "overall_success": {
+        "per_run_pass_counts": [
+          9,
+          7,
+          6
+        ],
+        "per_run_total": 12,
+        "aggregate_pass_count": 22,
+        "aggregate_total": 36,
+        "per_run_scores": [
+          0.75,
+          0.583333,
+          0.5
+        ],
+        "mean": 0.611111,
+        "sample_sem": 0.073493,
+        "range": [
+          0.5,
+          0.75
+        ]
+      },
+      "checkpoint_pass_rate": {
+        "per_run_pass_counts": [
+          43,
+          41,
+          39
+        ],
+        "per_run_total": 48,
+        "aggregate_pass_count": 123,
+        "aggregate_total": 144,
+        "per_run_scores": [
+          0.895833,
+          0.854167,
+          0.8125
+        ],
+        "mean": 0.854167,
+        "sample_sem": 0.024056,
+        "range": [
+          0.8125,
+          0.895833
+        ]
+      }
+    },
+    "harbor": {
+      "overall_success": {
+        "per_run_pass_counts": [
+          10,
+          10,
+          6
+        ],
+        "per_run_total": 12,
+        "aggregate_pass_count": 26,
+        "aggregate_total": 36,
+        "per_run_scores": [
+          0.833333,
+          0.833333,
+          0.5
+        ],
+        "mean": 0.722222,
+        "sample_sem": 0.111111,
+        "range": [
+          0.5,
+          0.833333
+        ]
+      },
+      "checkpoint_pass_rate": {
+        "per_run_pass_counts": [
+          45,
+          45,
+          38
+        ],
+        "per_run_total": 48,
+        "aggregate_pass_count": 128,
+        "aggregate_total": 144,
+        "per_run_scores": [
+          0.9375,
+          0.9375,
+          0.791667
+        ],
+        "mean": 0.888889,
+        "sample_sem": 0.048611,
+        "range": [
+          0.791667,
+          0.9375
+        ]
+      }
+    },
+    "comparison": {
+      "overall_success": {
+        "harbor_minus_original": 0.111111,
+        "run_ranges_overlap": true
+      },
+      "checkpoint_pass_rate": {
+        "harbor_minus_original": 0.034722,
+        "run_ranges_overlap": true
+      }
+    }
+  }
+}
