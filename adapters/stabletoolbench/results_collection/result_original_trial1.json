@@ -1,0 +1,101 @@
+{
+  "run": "1",
+  "side": "original",
+  "planned": 5,
+  "attempted": 5,
+  "scored": 5,
+  "mean_sopr": 0.9333333333333333,
+  "tasks": [
+    {
+      "query_id": 608,
+      "sopr": 0.6666666666666666,
+      "judge_called": true,
+      "labels": [
+        "Unsolved",
+        "Solved",
+        "Solved"
+      ],
+      "stop_reason": "terminal",
+      "model_calls": 3,
+      "requested_tool_calls": 4,
+      "tool_calls": 4,
+      "final_depth": 11,
+      "trace_sha256": "c8cc34a2653f23fee42cc2e0794fbfb295cce2230def180fedf47e2933523602"
+    },
+    {
+      "query_id": 1073,
+      "sopr": 1.0,
+      "judge_called": true,
+      "labels": [
+        "Solved",
+        "Solved",
+        "Solved"
+      ],
+      "stop_reason": "terminal",
+      "model_calls": 4,
+      "requested_tool_calls": 4,
+      "tool_calls": 4,
+      "final_depth": 12,
+      "trace_sha256": "86a0943fe16f4e77e19daa99362f1c48960d6ea1dbd2bccb71ee1ea466c087a2"
+    },
+    {
+      "query_id": 23982,
+      "sopr": 1.0,
+      "judge_called": true,
+      "labels": [
+        "Solved",
+        "Solved",
+        "Solved"
+      ],
+      "stop_reason": "terminal",
+      "model_calls": 5,
+      "requested_tool_calls": 8,
+      "tool_calls": 8,
+      "final_depth": 21,
+      "trace_sha256": "59d723089449bb433baa91acf72f8aa520255aba2d96c7429e1baaf7d84af0a1"
+    },
+    {
+      "query_id": 79620,
+      "sopr": 1.0,
+      "judge_called": true,
+      "labels": [
+        "Solved",
+        "Solved",
+        "Solved"
+      ],
+      "stop_reason": "terminal",
+      "model_calls": 2,
+      "requested_tool_calls": 3,
+      "tool_calls": 3,
+      "final_depth": 8,
+      "trace_sha256": "58a04dc8c334c2f9603debf2ecc4a32aa34ccff962d48f57fff909a0203c5b49"
+    },
+    {
+      "query_id": 88193,
+      "sopr": 1.0,
+      "judge_called": true,
+      "labels": [
+        "Solved",
+        "Solved",
+        "Solved"
+      ],
+      "stop_reason": "terminal",
+      "model_calls": 2,
+      "requested_tool_calls": 2,
+      "tool_calls": 2,
+      "final_depth": 6,
+      "trace_sha256": "dc13a1c8cc5593ee9ea315370f58b1a4e234cd96243be7a5ea8f937a99445e8e"
+    }
+  ],
+  "source_batches": {
+    "original_plan": [
+      608,
+      1073,
+      23982,
+      79620
+    ],
+    "additional_paired_run": [
+      88193
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "adapter": "stabletoolbench",
+  "harbor_version": "0.26.0",
+  "backend": "daytona",
+  "runs_per_side": 3,
+  "adapter_pr": "https://github.com/harbor-index/adapters/pull/31",
+  "driver": "https://github.com/HaoyueBai98/adapters/tree/e6eda565b3c05663a1de6be4df8e02ae15af72ea/src/stabletoolbench",
+  "agent": "stabletoolbench-cot@aa4ed9f",
+  "model": "deepseek-v4.1-flash",
+  "judge": "claude-sonnet-4-6",
+  "judge_votes": 3,
+  "split": "G1_instruction",
+  "query_ids": [
+    608,
+    1073,
+    23982,
+    79620,
+    88193
+  ],
+  "protocol": {
+    "upstream_revision": "aa4ed9f4737ad98bd706663f01d63623c3427812",
+    "algorithm_sha256": "16a6f7277a13362794d04597c7ab83190fa3460c35e99e6bdeb69d85d9276eef",
+    "method": "CoT@1",
+    "chain_depth_limit": 50,
+    "observation_limit_chars": 1024,
+    "budgets_sec": {
+      "trial": 870,
+      "model": 60,
+      "simulator": 110
+    },
+    "model": "deepseek-v4.1-flash",
+    "decoding": {
+      "temperature": 0,
+      "max_tokens": 1024,
+      "frequency_penalty": 0,
+      "presence_penalty": 0,
+      "thinking": {
+        "type": "disabled"
+      }
+    }
+  },
+  "simulator": "MirrorAPI-Cache@df8f586d0f8d17bcbbaee11f1e8f9dd178a28c68"
+}

@@ -1,0 +1,61 @@
+{
+  "controller": {
+    "side": "original",
+    "query_id": 23982,
+    "upstream_revision": "aa4ed9f4737ad98bd706663f01d63623c3427812",
+    "algorithm_sha256": "16a6f7277a13362794d04597c7ab83190fa3460c35e99e6bdeb69d85d9276eef",
+    "method": "CoT@1",
+    "chain_depth_limit": 50,
+    "model": "deepseek-v4.1-flash",
+    "decoding": {
+      "temperature": 0,
+      "max_tokens": 1024,
+      "frequency_penalty": 0,
+      "presence_penalty": 0,
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "observation_limit_chars": 1024,
+    "stop_reason": "terminal",
+    "execution_status": "completed",
+    "budgets_sec": {
+      "trial": 870,
+      "model": 60,
+      "simulator": 110
+    },
+    "final_depth": 43,
+    "model_calls": 7,
+    "completed_model_turns": 7,
+    "tool_calls": 18,
+    "completed_tool_nodes": 18,
+    "requested_tool_calls": 18,
+    "counts_complete": true,
+    "usage": {
+      "prompt_tokens": 20728,
+      "completion_tokens": 2012,
+      "total_tokens": 22740
+    },
+    "observation_codes": {
+      "0": 17,
+      "3": 1
+    }
+  },
+  "score": {
+    "query_id": 23982,
+    "sopr": 1.0,
+    "judge_called": true,
+    "labels": [
+      "Solved",
+      "Solved",
+      "Solved"
+    ],
+    "stop_reason": "terminal",
+    "model_calls": 7,
+    "requested_tool_calls": 18,
+    "tool_calls": 18,
+    "final_depth": 43,
+    "trace_sha256": "7f88ec4bab8abb0bab8c24716cc980961091591c26276147c163d477dacf2b5b"
+  },
+  "batch": "original_plan"
+}
