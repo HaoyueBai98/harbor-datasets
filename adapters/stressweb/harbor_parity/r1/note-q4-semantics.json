@@ -1,0 +1,12 @@
+{
+  "task": "note-q4-semantics",
+  "reward": 1,
+  "checkpoint_pass_rate": 1.0,
+  "checkpoints": {
+    "cp1_navigated_to_workspace_page": true,
+    "cp2_navigated_to_personal_workspace": true,
+    "cp3_folder_created_successfully": true,
+    "cp4_folder_name_correct": true
+  },
+  "task_checksum": "5e664bed8510f5b3bb3e76fec76a9fd983faa4b069454308f2d61c68512de208"
+}

@@ -1,0 +1,12 @@
+{
+  "task": "note-q1-failed",
+  "reward": 1,
+  "checkpoint_pass_rate": 1.0,
+  "checkpoints": {
+    "cp1_document_created": true,
+    "cp2_title_correct": true,
+    "cp3_content_correct": true,
+    "cp4_bold_formatting": true
+  },
+  "task_checksum": "605dc868a4d95b61b5f540cc4aa6a83c953374d773886667778b7e5f799b321c"
+}

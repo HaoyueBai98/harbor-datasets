@@ -1,0 +1,232 @@
+{
+  "benchmark": "StressWeb",
+  "website": "Note",
+  "verification": "Harbor oracle and no-action controls",
+  "code_revision": "be52dbf33051c9b86e8e4d3c4e2394548906c75b",
+  "data_revision": "4cda241d145b2026365c3f122cccc44123798327",
+  "task_file_manifest_sha256": "113e2c6255f6932c15b96abfedb5764d99f2001f225c8411fb6bb1952ec401b3",
+  "primary_metric": "upstream overall_success",
+  "oracle": {
+    "agent": "oracle",
+    "provider": "daytona",
+    "harbor_version": "0.26.0",
+    "started_at": "2026-12-21T04:46:45.799771",
+    "finished_at": "2026-12-21T05:25:55.511147",
+    "task_count": 12,
+    "reward_one_count": 12,
+    "checkpoints_passed": 48,
+    "checkpoints_total": 48,
+    "tasks": [
+      {
+        "task": "stressweb/note-q1-chaos",
+        "query_id": 1,
+        "mode": "chaos",
+        "task_digest": "sha256:9c0628b5a1435c548d20c11f3a08273c2b2e854e496eb5771aabc0f1715152f1",
+        "task_checksum": "b2e96fefcfb946c4b1f27eed796c185c91d229562bbdebe62e3e5f6d13996307",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q1-clean",
+        "query_id": 1,
+        "mode": "clean",
+        "task_digest": "sha256:f440e4e5b08a0d1062eab67fe35feac9ee397137e9091b3a9e70a3b1d55e5797",
+        "task_checksum": "6f117baaf183d24bd83a132db40d1e4aa41b8d081fba9c28e52222f1db7bfd4d",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q1-failed",
+        "query_id": 1,
+        "mode": "failed",
+        "task_digest": "sha256:2880639579225585958a1577fc4b82c5eea81e0290aa94748cc7bc2ca5da7537",
+        "task_checksum": "605dc868a4d95b61b5f540cc4aa6a83c953374d773886667778b7e5f799b321c",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q1-perturbed",
+        "query_id": 1,
+        "mode": "perturbed",
+        "task_digest": "sha256:d78f53e50fe22ca4f26557907206f6268102a4747c6034afb68159532d3f72af",
+        "task_checksum": "67e56740b87e84c15b279080ab4d5060449eb59e36db9eca941249d72f2fc329",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q1-semantice",
+        "query_id": 1,
+        "mode": "semanticE",
+        "task_digest": "sha256:77ec549a5405b00c4ebb90538b4ecc944849df96a82a854d428330e8a3926cdf",
+        "task_checksum": "c712b8ff2e522098f18f1399ce9683656e8403ca5fe5ffebc16d7196728ac3e8",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q1-semantics",
+        "query_id": 1,
+        "mode": "semanticS",
+        "task_digest": "sha256:e2cc188617243b91c2e03bcacb5b909fc33e83a2e2daa5e04fd12b2bc47c50e8",
+        "task_checksum": "8af9f7bcdeb3406a717f02527c24d8e8aa0bc7b86e892a131a0c527b41edc02b",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_document_created": true,
+          "cp2_title_correct": true,
+          "cp3_content_correct": true,
+          "cp4_bold_formatting": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-chaos",
+        "query_id": 4,
+        "mode": "chaos",
+        "task_digest": "sha256:dc06dd863d65ee011265b3adecb3a46f7d32e951b77130a1ab806787909c0fa6",
+        "task_checksum": "2d5ac01a9607312ea535b6265ee694c506307929a8e239f6de40e75067a92f6f",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-clean",
+        "query_id": 4,
+        "mode": "clean",
+        "task_digest": "sha256:62641c2fedf077114969c4a17524b3c59380232e30068e467112d1178af3f687",
+        "task_checksum": "2bb7e7b8f11b35d8930b769606e816fb2931ce25b1443aee1cdb0e0227eb9fd8",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-failed",
+        "query_id": 4,
+        "mode": "failed",
+        "task_digest": "sha256:7a53679f217f2aea6697bf453332e5a0aa1cb755409a10c266b1ce10c88231e5",
+        "task_checksum": "9e343a1a4530015a1e74faa0d60af72493ff6b6c4827f7a4d9192bea6dd9b4d7",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-perturbed",
+        "query_id": 4,
+        "mode": "perturbed",
+        "task_digest": "sha256:77fef6ce9662c3c66e141e3d7c5506eaa1b0518c69026fe0e4865844ee5ae048",
+        "task_checksum": "6b293c1cb21a2920d3934dcd668aa11754af0e0aa16e16da641d5490f7f99fff",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-semantice",
+        "query_id": 4,
+        "mode": "semanticE",
+        "task_digest": "sha256:de6b003e65d30b6026f31827e2bfbf913526ccb219a58b022c8a5163e5387aed",
+        "task_checksum": "2bfd21bc35884042a72835bd860b121209c3279d045d1feb01a819c91146453e",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      },
+      {
+        "task": "stressweb/note-q4-semantics",
+        "query_id": 4,
+        "mode": "semanticS",
+        "task_digest": "sha256:bbc0bed040260da8676b9b07905e94c9418641f7189085a5e575f109781c454f",
+        "task_checksum": "5e664bed8510f5b3bb3e76fec76a9fd983faa4b069454308f2d61c68512de208",
+        "reward": 1,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": true,
+          "cp2_navigated_to_personal_workspace": true,
+          "cp3_folder_created_successfully": true,
+          "cp4_folder_name_correct": true
+        }
+      }
+    ]
+  },
+  "no_action_controls": {
+    "agent": "nop",
+    "provider": "daytona",
+    "harbor_version": "0.26.0",
+    "started_at": "2026-12-21T05:26:04.190857",
+    "finished_at": "2026-12-21T05:31:37.741425",
+    "task_count": 2,
+    "reward_one_count": 0,
+    "checkpoints_passed": 0,
+    "checkpoints_total": 8,
+    "tasks": [
+      {
+        "task": "stressweb/note-q1-clean",
+        "query_id": 1,
+        "mode": "clean",
+        "task_digest": "sha256:f440e4e5b08a0d1062eab67fe35feac9ee397137e9091b3a9e70a3b1d55e5797",
+        "task_checksum": "6f117baaf183d24bd83a132db40d1e4aa41b8d081fba9c28e52222f1db7bfd4d",
+        "reward": 0,
+        "checkpoints": {
+          "cp1_document_created": false,
+          "cp2_title_correct": false,
+          "cp3_content_correct": false,
+          "cp4_bold_formatting": false
+        }
+      },
+      {
+        "task": "stressweb/note-q4-clean",
+        "query_id": 4,
+        "mode": "clean",
+        "task_digest": "sha256:62641c2fedf077114969c4a17524b3c59380232e30068e467112d1178af3f687",
+        "task_checksum": "2bb7e7b8f11b35d8930b769606e816fb2931ce25b1443aee1cdb0e0227eb9fd8",
+        "reward": 0,
+        "checkpoints": {
+          "cp1_navigated_to_workspace_page": false,
+          "cp2_navigated_to_personal_workspace": false,
+          "cp3_folder_created_successfully": false,
+          "cp4_folder_name_correct": false
+        }
+      }
+    ]
+  },
+  "adapter_revision": "38b9b5bf13275b7297e39aed11e360fa518d1019"
+}

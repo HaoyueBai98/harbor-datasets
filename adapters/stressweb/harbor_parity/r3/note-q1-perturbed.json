@@ -1,0 +1,12 @@
+{
+  "task": "note-q1-perturbed",
+  "reward": 0,
+  "checkpoint_pass_rate": 0.75,
+  "checkpoints": {
+    "cp1_document_created": true,
+    "cp2_title_correct": true,
+    "cp3_content_correct": true,
+    "cp4_bold_formatting": false
+  },
+  "task_checksum": "67e56740b87e84c15b279080ab4d5060449eb59e36db9eca941249d72f2fc329"
+}

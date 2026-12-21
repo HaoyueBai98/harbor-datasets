@@ -1,0 +1,11 @@
+{
+  "task": "note-q4-failed",
+  "reward": 0,
+  "checkpoint_pass_rate": 0.75,
+  "checkpoints": {
+    "cp1_navigated_to_workspace_page": true,
+    "cp2_navigated_to_personal_workspace": true,
+    "cp3_folder_created_successfully": false,
+    "cp4_folder_name_correct": true
+  }
+}

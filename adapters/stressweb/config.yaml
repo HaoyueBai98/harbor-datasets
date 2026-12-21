@@ -1,0 +1,20 @@
+{
+  "adapter": "stressweb",
+  "harbor_version": "0.26.0",
+  "backend": "daytona",
+  "runs_per_side": 3,
+  "adapter_pr": "https://github.com/harbor-index/adapters/pull/30",
+  "driver": "https://github.com/HaoyueBai98/adapters/tree/38b9b5bf13275b7297e39aed11e360fa518d1019/src/stressweb/scripts/parity",
+  "agent": "stressweb-note@be52dbf",
+  "model": "deepseek-v4.1-flash",
+  "data_revision": "4cda241d145b2026365c3f122cccc44123798327",
+  "code_revision": "be52dbf33051c9b86e8e4d3c4e2394548906c75b",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "max_actions": 100,
+  "max_tokens": 16384,
+  "dom_collected": true,
+  "dom_text_sent_to_model": false
+}

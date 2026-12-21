@@ -1,0 +1,11 @@
+{
+  "task": "note-q4-perturbed",
+  "reward": 1,
+  "checkpoint_pass_rate": 1.0,
+  "checkpoints": {
+    "cp1_navigated_to_workspace_page": true,
+    "cp2_navigated_to_personal_workspace": true,
+    "cp3_folder_created_successfully": true,
+    "cp4_folder_name_correct": true
+  }
+}

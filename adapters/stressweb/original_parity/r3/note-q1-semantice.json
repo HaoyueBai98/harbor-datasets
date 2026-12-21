@@ -1,0 +1,11 @@
+{
+  "task": "note-q1-semantice",
+  "reward": 0,
+  "checkpoint_pass_rate": 0.75,
+  "checkpoints": {
+    "cp1_document_created": true,
+    "cp2_title_correct": true,
+    "cp3_content_correct": true,
+    "cp4_bold_formatting": false
+  }
+}

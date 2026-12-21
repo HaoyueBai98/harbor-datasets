@@ -1,0 +1,142 @@
+{
+  "run": "r2",
+  "side": "original",
+  "stats": {
+    "reward": 0.5833333333333334,
+    "checkpoint_pass_rate": 0.8541666666666666
+  },
+  "tasks": [
+    {
+      "task": "note-q1-clean",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": true,
+        "cp4_bold_formatting": true
+      }
+    },
+    {
+      "task": "note-q1-chaos",
+      "reward": 0,
+      "checkpoint_pass_rate": 0.75,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": true,
+        "cp4_bold_formatting": false
+      }
+    },
+    {
+      "task": "note-q1-failed",
+      "reward": 0,
+      "checkpoint_pass_rate": 0.5,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": false,
+        "cp4_bold_formatting": false
+      }
+    },
+    {
+      "task": "note-q1-perturbed",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": true,
+        "cp4_bold_formatting": true
+      }
+    },
+    {
+      "task": "note-q1-semantice",
+      "reward": 0,
+      "checkpoint_pass_rate": 0.75,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": true,
+        "cp4_bold_formatting": false
+      }
+    },
+    {
+      "task": "note-q1-semantics",
+      "reward": 0,
+      "checkpoint_pass_rate": 0.75,
+      "checkpoints": {
+        "cp1_document_created": true,
+        "cp2_title_correct": true,
+        "cp3_content_correct": true,
+        "cp4_bold_formatting": false
+      }
+    },
+    {
+      "task": "note-q4-clean",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": true,
+        "cp4_folder_name_correct": true
+      }
+    },
+    {
+      "task": "note-q4-chaos",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": true,
+        "cp4_folder_name_correct": true
+      }
+    },
+    {
+      "task": "note-q4-failed",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": true,
+        "cp4_folder_name_correct": true
+      }
+    },
+    {
+      "task": "note-q4-perturbed",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": true,
+        "cp4_folder_name_correct": true
+      }
+    },
+    {
+      "task": "note-q4-semantice",
+      "reward": 1,
+      "checkpoint_pass_rate": 1.0,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": true,
+        "cp4_folder_name_correct": true
+      }
+    },
+    {
+      "task": "note-q4-semantics",
+      "reward": 0,
+      "checkpoint_pass_rate": 0.5,
+      "checkpoints": {
+        "cp1_navigated_to_workspace_page": true,
+        "cp2_navigated_to_personal_workspace": true,
+        "cp3_folder_created_successfully": false,
+        "cp4_folder_name_correct": false
+      }
+    }
+  ]
+}

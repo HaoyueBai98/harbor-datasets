@@ -1,0 +1,12 @@
+{
+  "task": "note-q1-chaos",
+  "reward": 1,
+  "checkpoint_pass_rate": 1.0,
+  "checkpoints": {
+    "cp1_document_created": true,
+    "cp2_title_correct": true,
+    "cp3_content_correct": true,
+    "cp4_bold_formatting": true
+  },
+  "task_checksum": "b2e96fefcfb946c4b1f27eed796c185c91d229562bbdebe62e3e5f6d13996307"
+}

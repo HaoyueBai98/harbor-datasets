@@ -1,0 +1,12 @@
+{
+  "task": "note-q1-clean",
+  "reward": 1,
+  "checkpoint_pass_rate": 1.0,
+  "checkpoints": {
+    "cp1_document_created": true,
+    "cp2_title_correct": true,
+    "cp3_content_correct": true,
+    "cp4_bold_formatting": true
+  },
+  "task_checksum": "6f117baaf183d24bd83a132db40d1e4aa41b8d081fba9c28e52222f1db7bfd4d"
+}
